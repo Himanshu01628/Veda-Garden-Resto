@@ -1,36 +1,52 @@
-# Veda-Garden-Resto
+# Veda Garden — Vegetarian Restaurant Website
 
-Veda garden is a restaurant website which will be useful for food brands.
+Veda Garden is a Next.js restaurant website concept for a vegetarian dining experience. The application includes a dish menu, customer accounts, cart and order flows, reservation features, and admin-facing order tools.
 
-## Tech Stack
-- Next.js (App Router)
-- React
-- MongoDB / Mongoose
-- Tailwind CSS / Vanilla CSS
-- Nodemailer
+## Features
 
-## Getting Started
+- Restaurant landing pages, menu browsing, and dish details
+- Customer sign-up, login, and account settings
+- Cart, order, and reservation experiences
+- Admin pages for managing menu and orders
+- MongoDB-backed data models and email support
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/AlphaHub-Lab/Veda-Garden-Resto.git
-   cd Veda-Garden-Resto
-   ```
+This is an application codebase, not a restaurant directory or booking marketplace. Confirm which services are implemented and available in a deployment before presenting them to customers.
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+## Technology
 
-3. **Set up Environment Variables:**
-   Copy `.env.example` to `.env.local` and fill in your credentials:
-   ```bash
-   cp .env.example .env.local
-   ```
+- Next.js App Router and React
+- MongoDB with Mongoose
+- Tailwind CSS and custom styles
+- Nodemailer for email workflows
 
-4. **Run the development server:**
-   ```bash
-   npm run dev
-   ```
+## Local setup
 
-   Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Requirements: Node.js, npm, and a MongoDB connection.
+
+```bash
+git clone https://github.com/Himanshu01628/Veda-Garden-Resto.git
+cd Veda-Garden-Resto
+npm install
+```
+
+Copy the example environment file and configure the values required by the app:
+
+```bash
+cp .env.example .env.local
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). For production:
+
+```bash
+npm run build
+npm start
+```
+
+## SEO and search indexing
+
+Page metadata is defined in `src/app/layout.js`; the repository also includes `src/app/robots.txt` and `src/app/sitemap.xml`. Before deploying, verify that the sitemap uses the correct public site URL and only lists live, canonical pages. Keep titles, descriptions, menu details, and any local-business information accurate. SEO improvements can support discovery but cannot guarantee a Google ranking.
+
+## License
+
+No license file is currently provided. Contact the repository owner before reuse.
